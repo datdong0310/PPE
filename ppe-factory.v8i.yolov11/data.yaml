@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ["boots", "earmuffs", "glasses", "gloves", "helmet", "person", "vest"]
+
+roboflow:
+  workspace: test-uooq1
+  project: ppe-factory-bmdcj
+  version: 8
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-uooq1/ppe-factory-bmdcj/dataset/8
